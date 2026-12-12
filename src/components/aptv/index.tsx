@@ -1,4 +1,5 @@
 import TV from "../../assets/img/bg-tv.png";
+import video from "../../assets/video/video-tv.m4v?url";
 
 export const Aptv = () => {
   return (
@@ -67,9 +68,9 @@ export const Aptv = () => {
         z-[-1]
         "
         >
-          <video autoPlay loop muted>
+          <video autoPlay loop muted playsInline>
             <source
-              src="https://lucasccgomes.github.io/ccflix/video/lucasflix-video-tv.m4v"
+              src={video}
               type="video/mp4"
             />
           </video>
